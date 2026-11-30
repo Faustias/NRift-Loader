@@ -1,5 +1,5 @@
 """
-Rift Loader — paste a link, get a file.
+Rift Loader - paste a link, get a file.
  * Video link (YouTube, VK, TikTok, X, etc.) -> video (via yt-dlp)
  * Direct file link -> downloads file as-is
 """

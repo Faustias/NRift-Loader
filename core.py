@@ -1,4 +1,4 @@
-﻿"""Rift Loader — download backend (no GUI)."""
+﻿"""Rift Loader - download backend (no GUI)."""
 import os
 import re
 import shutil
@@ -284,7 +284,7 @@ class Downloader:
                 opts["merge_output_format"] = "mp4"
             else:
                 opts["format"] = "b"  # single pre-merged file
-                self.post("log", "FFmpeg not found — downloading best single file (without merging). "
+                self.post("log", "FFmpeg not found - downloading best single file (without merging). "
                                  "Click 'INSTALL FFMPEG' for best quality.")
 
         self.post("status", "Fetching video info...")
