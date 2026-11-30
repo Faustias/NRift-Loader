@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+build/
+build_onedir/
+dist/
+*.spec
+installer/*.bmp
+installer/wizard_preview.png
+.venv/
+venv/
