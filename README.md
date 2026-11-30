@@ -1,4 +1,4 @@
-# Rift Loader
+# NRift Loader
 
 A simple Windows application for downloading videos, audio, and direct files via a link.
 
